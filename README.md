@@ -12,9 +12,9 @@ Number 2: Post-yield period of the isolation system ($T_d$), in seconds.
 
 Number 3: First-to-post-yield stiffness ratio ($k_{1d}$), unitless.
 
-Number 4: Period ratio ($T_{eff}/T_d$), unitless.
+Number 4: Period ratio ($T_{eff}/T_s$), unitless.
 
-Number 5: Number of stories ({$N$), unitless.
+Number 5: Number of stories ($N$), unitless.
 
 Number 6: NGA number of the ground motion, unitless.
 
